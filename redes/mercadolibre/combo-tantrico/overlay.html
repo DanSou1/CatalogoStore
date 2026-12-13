@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bodoni;src:url(/home/claude/catalogostore/tools/piezas/fonts/BodoniModa.ttf)}
+@font-face{font-family:Corm;src:url(/home/claude/catalogostore/tools/piezas/fonts/CormorantGaramond-Italic.ttf);font-style:italic}
+@font-face{font-family:Archivo;src:url(/home/claude/catalogostore/tools/piezas/fonts/Archivo.ttf)}
+*{margin:0;box-sizing:border-box} html,body{background:transparent}
+#c{width:1080px;height:520px;position:relative;font-family:Archivo;color:#F6EEF8}
+.eb{position:absolute;width:100%;text-align:center;letter-spacing:9px;font-size:30px;font-weight:700;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.t1{position:absolute;width:100%;text-align:center;font-family:Bodoni;font-size:120px;line-height:1;text-shadow:0 4px 24px rgba(0,0,0,.75)}
+.t2{position:absolute;width:100%;text-align:center;font-family:Corm;font-style:italic;font-size:150px;line-height:1;
+ background:linear-gradient(90deg,#FF4FB3,#C77DFF 55%,#8FB0FF);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 16px rgba(255,79,179,.55)) drop-shadow(0 4px 14px rgba(0,0,0,.7))}
+.card{position:absolute;left:50%;transform:translateX(-50%);top:150px;display:flex;align-items:center;gap:22px;
+ background:rgba(14,5,22,.82);border:2px solid rgba(255,79,179,.75);box-shadow:0 0 34px rgba(255,79,179,.45),0 10px 30px rgba(0,0,0,.5);
+ border-radius:80px;padding:22px 46px 22px 22px;white-space:nowrap}
+.num{width:92px;height:92px;border-radius:50%;background:#FF4FB3;color:#1a0712;font-weight:800;font-size:46px;display:flex;align-items:center;justify-content:center}
+.txt b{display:block;font-size:52px;font-weight:800;line-height:1.05}
+.txt span{display:block;font-size:32px;color:#ffc6e6;margin-top:4px;font-family:Corm;font-style:italic;font-size:40px}
+</style></head><body><div id="c"></div><script>
+const V=new URLSearchParams(location.search).get('v');const c=document.getElementById('c');
+const item=(n,b,s)=>`<div class="card"><div class="num">${n}</div><div class="txt"><b>${b}</b>${s?'<span>'+s+'</span>':''}</div></div>`;
+const M={
+ hook:`<div class="eb" style="top:40px">LO QUE AGREGASTE AL CARRITO</div><div class="t1" style="top:100px">Combo</div><div class="t2" style="top:225px">Tántrico.</div>`,
+ i1:item('1','Lubricante lychee','sensación caliente'),
+ i2:item('2','Perfume con feromonas','para él'),
+ i3:item('3','Baraja tántrica','para jugar en pareja'),
+ i4:item('4','Labial con feromonas','para ella'),
+ i5:item('5','Lubricante multiorgasmos',''),
+ i6:item('✦','Presentación de regalo','lista para entregar'),
+ i7:item('+','Regalito sorpresa','¡siempre diferente!')};
+c.innerHTML=M[V];
+</script></body></html>
