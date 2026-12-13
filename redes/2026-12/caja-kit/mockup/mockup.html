@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:radial-gradient(ellipse at 50% 40%,#2a1838,#0c0712 70%);width:1600px;height:1200px;overflow:hidden}
+.scene{position:absolute;left:50%;top:54%;perspective:2600px}
+.box{position:relative;transform-style:preserve-3d;transform:rotateX(-28deg) rotateY(-32deg)}
+.f{position:absolute;backface-visibility:hidden;background-size:100% 100%}
+/* 1 mm = 4.2 px */
+.top{width:672px;height:462px;left:-336px;top:-231px;background-image:url(tapa.png);transform:rotateX(90deg) translateZ(105px)}
+.front{width:672px;height:210px;left:-336px;top:-105px;background-image:url(frente.png);transform:translateZ(231px)}
+.right{width:462px;height:210px;left:-231px;top:-105px;background-image:url(lateral-derecho.png);transform:rotateY(90deg) translateZ(336px)}
+.front::after,.right::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000,#0006)}
+.right::after{background:#0005}
+.shadow{position:absolute;left:-520px;top:230px;width:1040px;height:180px;background:radial-gradient(ellipse,#000c,#0000 70%);filter:blur(18px)}
+.cap{position:absolute;left:0;right:0;bottom:46px;text-align:center;color:#cdb8d8;font:24px/1.3 sans-serif;letter-spacing:4px}
+</style></head><body><div class="scene"><div class="shadow"></div><div class="box">
+<div class="f top"></div><div class="f front"></div><div class="f right"></div></div></div>
+<div class="cap">CAJA XPERIENCELOVE · 16 × 11 × 5 CM</div></body></html>
