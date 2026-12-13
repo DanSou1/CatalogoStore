@@ -3,20 +3,19 @@
 @font-face{font-family:Corm;src:url(../../../tools/piezas/fonts/CormorantGaramond-Italic.ttf)}
 html,body{margin:0}
 .c{position:relative;width:1640px;height:624px;overflow:hidden;background:#1a0820}
-.blur{position:absolute;inset:-60px;background:url(../../2026-11/daniela-mundo-abierto/base-canva.png) center 22%/cover;filter:blur(28px) saturate(1.3) brightness(.75)}
-.sky{position:absolute;inset:0;background:url(../../2026-11/daniela-mundo-abierto/base-canva.png) 0 -260px/1640px auto no-repeat;opacity:.55;
- -webkit-mask:linear-gradient(90deg,#000 0,#000 40%,#0000 62%)}
-.dani{position:absolute;left:700px;top:-95px;width:700px;height:933px;background:url(../../2026-11/daniela-mundo-abierto/base-canva.png) 0 0/100% 100%;
- -webkit-mask:linear-gradient(90deg,#0000 0,#000 18%,#000 82%,#0000 100%)}
-.vig{position:absolute;inset:0;background:linear-gradient(90deg,#07040Bee 0,#07040B99 30%,#0000 50%),linear-gradient(#0000 70%,#07040B88)}
-.scan{position:absolute;inset:0;background:repeating-linear-gradient(#fff0 0 3px,#ffffff07 3px 4px)}
-.logo{position:absolute;left:330px;top:150px;width:300px;filter:drop-shadow(0 0 18px #ff4fb3aa)}
-.kick{position:absolute;left:330px;top:120px;font:800 20px Archivo;letter-spacing:8px;color:#2ef2d6;text-shadow:0 0 12px #2ef2d6aa}
-.tag{position:absolute;left:334px;top:455px;font:italic 40px Corm;color:#F6EEF8}
-.tag b{font-weight:400;background:linear-gradient(90deg,#FF4FB3,#A855F7,#5B8CFF);-webkit-background-clip:text;color:transparent}
+.bg{position:absolute;inset:0}
+.dani{position:absolute;left:250px;top:-95px;width:700px;height:933px;background:url(../../2026-11/daniela-mundo-abierto/base-canva.png) 0 0/100% 100%;
+ filter:saturate(1.4) contrast(1.08) brightness(1.04);
+ -webkit-mask:linear-gradient(90deg,#0000 0,#000 14%,#000 84%,#0000 100%)}
+.vig{position:absolute;inset:0;background:linear-gradient(270deg,#1a0526d9 0,#1a052680 28%,#0000 48%)}
+.glow{position:absolute;right:120px;top:60px;width:620px;height:500px;background:radial-gradient(#ff4fb355,#0000 65%)}
+.scan{position:absolute;inset:0;background:repeating-linear-gradient(#fff0 0 3px,#ffffff06 3px 4px)}
+.box{position:absolute;left:1010px;top:110px;width:400px}
+.kick{font:800 20px Archivo;letter-spacing:8px;color:#2ef2d6;text-shadow:0 0 14px #2ef2d6}
+.logo{display:block;width:320px;margin-top:14px;filter:drop-shadow(0 0 16px #ff4fb3) drop-shadow(0 0 30px #a855f7aa) saturate(1.3)}
+.tag{margin-top:18px;font:italic 42px Corm;color:#fff;text-shadow:0 2px 12px #000a}
+.tag b{font-weight:400;background:linear-gradient(90deg,#FF4FB3,#C66BFF,#5B8CFF);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 8px #ff4fb3aa)}
 </style></head><body><div class="c">
-<img src="fondo.png" style="position:absolute;inset:0"><div class="dani"></div><div class="vig"></div><div class="scan"></div>
-<div class="kick">◆ BOGOTÁ</div>
-<img class="logo" src="../../../tools/piezas/logo_alpha.png">
-<div class="tag">Bienvenidos a <b>la ciudad.</b></div>
+<img class="bg" src="fondo.png"><div class="glow"></div><div class="dani"></div><div class="vig"></div><div class="scan"></div>
+<div class="box"><div class="kick">◆ BOGOTÁ</div><img class="logo" src="../../../tools/piezas/logo_alpha.png"><div class="tag">Bienvenidos a <b>la ciudad.</b></div></div>
 </div></body></html>
