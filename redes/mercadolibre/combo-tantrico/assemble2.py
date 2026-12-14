@@ -19,21 +19,21 @@ print(' '.join(f'{x}@{s:.2f}' for x,s,e in words))
 PH=[('ya',0.2,'hook','¿Ya lo agregaste al carrito?\\NMira todo lo que trae…'),
     ('lubricante',4.0,'i1','Lubricante {P}lychee{W},\\Ncon sensación caliente.'),
     ('perfume',6.5,'i2','Perfume con {P}feromonas{W},\\Npara él.'),
-    ('la',8.6,'i3','La baraja {P}tántrica.'),
+    ('la|lavaraja|labaraja',8.6,'i3','La baraja {P}tántrica.'),
     ('labial',10.6,'i4','Labial con {P}feromonas{W},\\Npara ella.'),
     ('y',13.0,'i5','Y el lubricante\\N{P}multiorgasmos.'),
     ('todo',15.75,'i6','Todo va en su\\N{P}caja de regalo…'),
     ('y',17.75,'i7','…y siempre te ponemos\\Nun {P}regalito sorpresa.'),
     ('agregalo',END_T+0.9,None,'¡{P}Agrégalo{W} al carrito!')]
 # locate anchors sequentially
-idx=0; starts=[]
+idx=0; starts=[]; aidx=[]
 if NOV:
     starts=[p[1] for p in PH]; words=[('x',0,PH[-1][1]+1.2)]
 for key,_,_,_ in ([] if NOV else PH):
-    while idx<len(words) and norm(words[idx][0])!=key: idx+=1
+    while idx<len(words) and norm(words[idx][0]) not in key.split('|'): idx+=1
     if idx>=len(words): raise SystemExit('no encontré '+key)
-    starts.append(words[idx][1]); idx+=1
-ends=starts[1:]+[words[-1][2]+0.3]
+    starts.append(words[idx][1]); aidx.append(idx); idx+=1
+ends=[words[j-1][2]+0.12 for j in aidx[1:]]+[words[-1][2]+0.3] if not NOV else starts[1:]+[words[-1][2]+0.3]
 # the "y" in 'y el lubricante' must come after labial; handled by sequential search
 segs=[]; cursor=0
 for (k,tgt,pill,sub),s,e in zip(PH,starts,ends):
