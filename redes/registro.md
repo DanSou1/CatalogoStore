@@ -24,3 +24,12 @@ fecha · formato · pilar · tema · producto ancla · plannerUrl
 - 2026-12-22 12:05 · Carrusel FB (5, sin Loción Trío) · mismo tema, texto neutro
 - 2026-12-22 15:00 · Historia IG+FB · Fondo Blanco para la novena
 - 2026-12-22 20:00 · Historia IG+FB · ¿Dudas con el regalo? WhatsApp
+
+## 23 dic 2026 (Metricool) · fin de año: juegos e hidratantes de sabor (Fondo Blanco agotado). Carruseles convertidos en reels con música (pedido de Daniel)
+- 2026-12-23 08:30 · Reel IG · humor/consejo · "Este año nos quedamos" · Fiesta Hot Drinks, Baraja Tántrica · https://app.metricool.com/planner/calendar?blogId=7371505&openWithPostUuid=5946024637861283285
+- 2026-12-23 08:35 · Reel FB (sin producto) · consejo · "Este 31 nos quedamos en casa" · — · https://app.metricool.com/planner/calendar?blogId=7371505&openWithPostUuid=4852265079967599687
+- 2026-12-23 09:00 · Historia IG (sticker enlace, aviso) · producto · Fiesta Hot Drinks · /p/juego-18.html · https://app.metricool.com/planner/calendar?blogId=7371505&openWithPostUuid=-4496322114414359104
+- 2026-12-23 19:30 · Reel IG · consejo · "Mucha familia, poca pareja" · Caramelo, Cappuccino, Crema de whisky · https://app.metricool.com/planner/calendar?blogId=7371505&openWithPostUuid=4829423786040442978
+- 2026-12-23 19:35 · Reel FB (sin producto) · consejo · "Mucha familia, poca pareja" · — · https://app.metricool.com/planner/calendar?blogId=7371505&openWithPostUuid=-3929281640648325565
+- 2026-12-23 20:00 · Historia IG (sticker encuesta, aviso) · producto · sabores · https://app.metricool.com/planner/calendar?blogId=7371505&openWithPostUuid=-8008958394188936088
+- 2026-12-24 13:00 · Historia IG (sticker enlace, aviso) · producto · Baraja Tántrica · /p/juego-04.html · https://app.metricool.com/planner/calendar?blogId=7371505&openWithPostUuid=125673848514235493
