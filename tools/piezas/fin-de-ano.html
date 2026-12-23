@@ -1,0 +1,88 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* Base copiada del carrusel 22 dic 2026 "Regalos de última hora que no son medias" (1080x1350) + historias (1080x1920). ?v=s1..s6 | st1..st3 */
+@font-face{font-family:Bodoni;src:url(fonts/BodoniModa.ttf)}
+@font-face{font-family:Corm;src:url(fonts/CormorantGaramond-Italic.ttf);font-style:italic}
+@font-face{font-family:Archivo;src:url(fonts/Archivo.ttf)}
+@font-face{font-family:AB;src:url(fonts/ArchivoBlack-Regular.ttf)}
+*{margin:0;box-sizing:border-box} body{background:#000}
+.c{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:Archivo;color:#F6EEF8;
+ background:radial-gradient(900px 800px at 50% 42%,#2a0f3d 0%,#12061c 58%,#07040B 100%)}
+.c.st{height:1920px}
+.g{position:absolute;border-radius:50%;filter:blur(110px)}
+.g1{width:560px;height:560px;left:-220px;top:180px;background:#FF4FB3;opacity:.26}
+.g2{width:600px;height:600px;right:-240px;bottom:-120px;background:#5B8CFF;opacity:.22}
+/* toque navideño suave: lucecitas doradas arriba */
+.lights{position:absolute;left:0;right:0;top:0;height:120px}
+.lights i{position:absolute;width:14px;height:14px;border-radius:50%;background:#ffd98a;box-shadow:0 0 18px 6px rgba(255,200,110,.55)}
+.lights svg{position:absolute;inset:0}
+.hdr{position:absolute;top:120px;left:60px;right:60px;display:flex;justify-content:space-between;align-items:center}
+.brand{display:flex;align-items:center;gap:12px;font-size:26px;font-weight:600}
+.brand i{width:54px;height:54px;border-radius:50%;background:#07040b url(logo_alpha.png) center/125% no-repeat;border:2px solid #ff4fb3;box-shadow:0 0 14px rgba(255,79,179,.5)}
+.age{border:2px solid rgba(246,238,248,.5);border-radius:30px;padding:6px 16px;font:22px AB}
+.eb{position:absolute;width:100%;text-align:center;letter-spacing:8px;font-size:25px;font-weight:700;color:#d9c3e6}
+.t1{position:absolute;width:100%;text-align:center;font-family:Bodoni;font-size:92px;line-height:1.04}
+.t2{position:absolute;width:100%;text-align:center;font-family:Corm;font-style:italic;font-weight:600;font-size:124px;line-height:1;
+ background:linear-gradient(90deg,#FF4FB3,#A855F7 55%,#5B8CFF);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(255,79,179,.45))}
+.ped{position:absolute;left:220px;width:640px;height:120px;border-radius:50%;background:radial-gradient(closest-side,#1c0b29,#0c0512);border:2px solid rgba(168,85,247,.7);box-shadow:0 0 40px rgba(168,85,247,.45)}
+.prod{position:absolute;left:50%;transform:translateX(-50%);filter:drop-shadow(0 22px 26px rgba(0,0,0,.7))}
+.foot{position:absolute;width:100%;text-align:center;font-size:34px;color:#e9dcef}
+.num{position:absolute;left:60px;top:250px;font:italic 600 150px/1 Corm;color:rgba(255,79,179,.35)}
+.seal{position:absolute;width:210px;height:210px;border-radius:50%;transform:rotate(-9deg);background:radial-gradient(circle at 35% 30%,#ff7cc6,#d02c8c);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;box-shadow:0 10px 30px rgba(208,44,140,.45)}
+.seal small{font-size:20px;font-weight:700;letter-spacing:2px}.seal b{font-family:Bodoni;font-size:40px;line-height:1.05}
+.chips{position:absolute;width:100%;display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.chip{border:2px solid rgba(246,238,248,.4);border-radius:40px;padding:12px 26px;font-size:30px}
+.wa{position:absolute;left:50%;transform:translateX(-50%);background:#25D366;color:#06210f;font-weight:800;font-size:42px;padding:20px 46px;border-radius:60px;white-space:nowrap}
+.swipe{position:absolute;right:60px;bottom:60px;font-size:26px;letter-spacing:4px;color:#d9c3e6}
+.txt{position:absolute;left:110px;right:110px;text-align:center;font-size:40px;line-height:1.45;color:#eadcf0}
+.sock{position:absolute;font-size:150px;filter:grayscale(.2)}
+.cross{position:absolute;width:190px;height:12px;background:#ff4fb3;border-radius:6px;box-shadow:0 0 16px #ff4fb3}
+.opt{position:absolute;left:120px;right:120px;height:150px;border-radius:28px;border:2px solid rgba(246,238,248,.35);background:rgba(255,255,255,.05);display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:700}
+</style></head><body><div class="c" id="c"><div class="g g1"></div><div class="g g2"></div><div class="lights" id="L"></div><div id="x"></div></div>
+<script>
+// Fin de año 2026: carrusel "El 31 en casa" (j1..j6, j6fb) + "Mucha familia, poca pareja" (p1..p6, p6fb) + historias (h1..h3). Sin +18, sin precios.
+const V=new URLSearchParams(location.search).get('v'),x=document.getElementById('x'),C=document.getElementById('c');
+if(V.startsWith('h'))C.classList.add('st');
+(()=>{const L=document.getElementById('L');let s='<svg width="1080" height="120"><path d="M0,30 Q270,95 540,40 T1080,35" stroke="rgba(255,217,138,.35)" stroke-width="2" fill="none"/></svg>';
+for(let i=0;i<14;i++){const t=i/13,xx=t*1080,yy=30+65*Math.sin(Math.PI*Math.min(t*2,1))*(t<.5?1:0)+(t>=.5?40-35*Math.sin(Math.PI*(t-.5)*2)*-0.4:0);s+=`<i style="left:${xx-7}px;top:${yy}px;opacity:${.6+.4*((i*7)%3)/2}"></i>`}L.innerHTML=s})();
+const hdr=(top=120)=>`<div class="hdr" style="top:${top}px"><div class="brand"><i></i><span>XperienceLove</span></div><div></div></div>`;
+const prod=(n,eb,t1,t2,img,ih,foot,seal,iw)=>hdr()+`<div class="num">${n}</div><div class="eb" style="top:270px">${eb}</div><div class="t1" style="top:320px">${t1}</div><div class="t2" style="top:418px">${t2}</div>
+<div class="ped" style="top:1050px"></div><img class="prod" src="${img}" style="top:${1105-ih}px;height:${ih}px">
+${seal?`<div class="seal" style="right:60px;top:600px">${seal}</div>`:''}
+<div class="foot" style="top:1205px">${foot}</div>`;
+const idea=(n,eb,t1,t2,txt,emo)=>hdr()+`<div class="num">${n}</div><div class="eb" style="top:300px">${eb}</div><div class="t1" style="top:360px">${t1}</div><div class="t2" style="top:460px">${t2}</div>
+<div class="sock" style="left:0;right:0;text-align:center;top:640px;font-size:130px">${emo}</div><div class="txt" style="top:860px">${txt}</div>`;
+const cierre=(t1,t2,foot,ig)=>hdr()+`<img src="logo_alpha.png" style="position:absolute;left:50%;transform:translateX(-50%);top:230px;height:360px">
+ <div class="t1" style="top:630px">${t1}</div><div class="t2" style="top:730px">${t2}</div><div class="foot" style="top:900px">${foot}</div>
+ ${ig?`<div class="chips" style="top:990px"><span class="chip">Envío discreto</span><span class="chip">Contra entrega en Bogotá</span></div><div class="wa" style="top:1110px">WhatsApp 300 467 5206</div>`:`<div class="foot" style="top:1150px;font-size:30px;color:#bfaecb">@x_experiencelove</div>`}`;
+const P={
+ j1:hdr()+`<div class="eb" style="top:300px">PLAN PARA EL 31</div><div class="t1" style="top:370px">Este año</div><div class="t2" style="top:470px">nos quedamos.</div>
+  <div class="sock" style="left:0;right:0;text-align:center;top:680px">🥂</div><div class="foot" style="top:900px;font-size:40px">(y no fue un plan aburrido)</div>
+  <div class="foot" style="top:980px;font-size:30px;color:#bfaecb">3 ideas para recibir el año en casa, en pareja</div><div class="swipe">DESLIZA →</div>`,
+ j2:idea('01','IDEA 01','El balance','del año.','Cada uno dice 3 cosas que salieron bien este año y 1 que quiere cambiar.<br><b>Sin discutir: solo escuchar.</b>','📝'),
+ j3:idea('02','IDEA 02','Una mesa,','cero pantallas.','Un juego de mesa los saca del celular y les deja risas de las buenas.<br><b>El que pierde lava la loza del 1.</b>','🎲'),
+ j4:prod('03','PARA LA PREVIA CON EL PARCHE','Fiesta','Hot Drinks.','recortes/fiesta_caja.png',560,'Cartas de retos, confesiones y tragos','<small>PARA</small><b>el<br>parche</b>'),
+ j5:prod('04','PARA CUANDO SE VAN TODOS','Baraja','Tántrica.','recortes/baraja_final.png',500,'Cartas para conocerse otra vez, los dos','<small>PARA</small><b>dos</b>'),
+ j6:cierre('¿Cuál va','con ustedes?','Comenta <b style="color:#ff7cc6">JUEGO</b> y te contamos cuál les va mejor.',1),
+ j6fb:cierre('¿Y ustedes','qué plan tienen?','Cuéntennos cómo van a recibir el año.',0),
+ p1:hdr()+`<div class="eb" style="top:300px">DICIEMBRE EN PAREJA</div><div class="t1" style="top:370px">Mucha familia,</div><div class="t2" style="top:470px">poca pareja.</div>
+  <div class="sock" style="left:0;right:0;text-align:center;top:680px">🎄</div><div class="foot" style="top:900px;font-size:40px">Novenas, visitas, almuerzos…</div>
+  <div class="foot" style="top:980px;font-size:30px;color:#bfaecb">¿Y la noche para los dos, pa' cuándo?</div><div class="swipe">DESLIZA →</div>`,
+ p2:idea('01','EL CONSEJO','Agenden','su noche.','Si no la ponen en el calendario, no pasa.<br>Una noche solo para ustedes: <b>sin celular, sin visitas y con postre.</b>','🗓️'),
+ p2fb:idea('01','EL CONSEJO','Agenden','su noche.','Si no la ponen en el calendario, no pasa.<br>Una noche solo para ustedes: <b>sin celular y sin visitas.</b>','🗓️'),
+ p3:prod('02','Y DE POSTRE…','El dulce','Caramelo.','recortes/caramelo_blur.png',540,'Hidratante íntimo de sabor · se siente tibio','<small>EL</small><b>dulce<br>clásico</b>'),
+ p4:prod('03','PARA LOS DEL TINTO','Sabor','Cappuccino.','recortes/cappuccino_blur.png',540,'Hidratante íntimo de sabor · se siente tibio','<small>AROMA</small><b>a café</b>'),
+ p5:prod('04','PARA EL BRINDIS DE LOS DOS','Crema','de whisky.','recortes/whisky_blur.png',540,'Hidratante íntimo de sabor · se siente tibio','<small>SABOR</small><b>de<br>diciembre</b>'),
+ p6:cierre('¿Cuál sería','su postre?','Comenta <b style="color:#ff7cc6">POSTRE</b> y te ayudamos a escoger.',1),
+ p6fb:cierre('¿Cuándo fue','su última cita?','Diciembre también es para ustedes dos.',0),
+ h1:hdr(260)+`<div class="eb" style="top:420px">¿SE AGOTÓ EL FONDO BLANCO? 😅</div><div class="t1" style="top:480px">Fiesta</div><div class="t2" style="top:578px">Hot Drinks.</div>
+  <div class="ped" style="top:1330px"></div><img class="prod" src="recortes/fiesta_caja.png" style="top:765px;height:620px">
+  <div class="foot" style="top:1500px">Retos, confesiones y tragos para el 31</div><div class="foot" style="top:1560px;font-size:26px;color:#bfaecb">Juego para adultos · Tomen con moderación</div>`,
+ h2:hdr(260)+`<div class="eb" style="top:400px">¿CUÁL ES SU POSTRE?</div><div class="t1" style="top:460px">Caramelo, cappuccino</div><div class="t2" style="top:560px">o crema de whisky.</div>
+  <img class="prod" src="recortes/caramelo_blur.png" style="top:780px;height:330px;left:230px"><img class="prod" src="recortes/cappuccino_blur.png" style="top:780px;height:330px;left:850px"><img class="prod" src="recortes/whisky_blur.png" style="top:1000px;height:360px">
+  <div class="foot" style="top:1420px">Hidratantes íntimos de sabor</div>`,
+ h3:hdr(260)+`<div class="eb" style="top:420px">PARA EL 31, CUANDO SE VAN TODOS</div><div class="t1" style="top:480px">Baraja</div><div class="t2" style="top:578px">Tántrica.</div>
+  <div class="ped" style="top:1330px"></div><img class="prod" src="recortes/baraja_final.png" style="top:735px;height:650px">
+  <div class="foot" style="top:1500px">Cartas para conocerse otra vez</div>`,
+};
+x.innerHTML=P[V];
+</script></body></html>
