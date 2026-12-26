@@ -77,6 +77,10 @@ Prompt de diseño de voz de Vale: `Young Colombian woman from Bogotá, 29 years 
 
 - **Parte 3 · La confesión de Vale** (Vale narra en primera persona): le contaba poco que a veces siente resequedad y evitaba esos momentos; aprende que es normal (estrés, cansancio, anticonceptivos) y que hablarlo es la mitad de la solución. Ancla: hidratante íntimo caramelo. Suspenso: el citófono, "Don Andrés, le llegó un paquete… y su mamá". Objetos nuevos: citófono blanco junto a la puerta.
 
+- **Parte 4 · La portería** (sitcom multicámara con caras, opción B): llega doña Gloria con la caja sin marca; "me quedo una semanita, mijo".
+
+- **Parte 5 · Una semana con la suegra** (26 dic 2026, Higgsfield MAGI-2 con audio nativo y las fotos de `parte-04/ref/` como referencia): Gloria se instala en el medio del sofá; encuentra la Torre de retos y shots, saca la ficha real "Ronda de tragos solo los solteros" y se la toma ("Su papá se quedó en Tunja. Hoy cuento como soltera"); Andrés tumba la torre. Ancla: Torre de retos y shots. Suspenso: "¿Y si me quedo hasta Año Nuevo?" → Parte 6. Video `parte-05/recien-mudados-parte-05.mp4` (43 s), montaje `parte-05/build_p5.py`.
+
 **Proyecto de Flow (desde el 28 oct 2026)**: el proyecto "Serie Recién mudados" ya no aparece en la cuenta. La serie sigue en el proyecto "oct 28 - 11:40" (flow.google.com/project/4d92fc93-67fc-4d66-a049-9acf7f1ca55c), con la imagen de referencia "apartment 2" (versión con cajas apiladas). Vale y Andrés se describen con el texto fijo de arriba en cada prompt.
 
 ## Tomas generadas (para reutilizar)
