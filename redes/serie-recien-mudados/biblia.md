@@ -81,6 +81,8 @@ Prompt de diseño de voz de Vale: `Young Colombian woman from Bogotá, 29 years 
 
 - **Parte 5 · Una semana con la suegra** (26 dic 2026, Higgsfield MAGI-2 con audio nativo y las fotos de `parte-04/ref/` como referencia): Gloria se instala en el medio del sofá; encuentra la Torre de retos y shots, saca la ficha real "Ronda de tragos solo los solteros" y se la toma ("Su papá se quedó en Tunja. Hoy cuento como soltera"); Andrés tumba la torre. Ancla: Torre de retos y shots. Suspenso: "¿Y si me quedo hasta Año Nuevo?" → Parte 6. Video `parte-05/recien-mudados-parte-05.mp4` (43 s), montaje `parte-05/build_p5.py`.
 
+- **Parte 6 · Las doce uvas** (26 dic 2026, Higgsfield Muse Video 2.0 gratis, 720p): 31 de diciembre. Gloria reparte las doce uvas, Andrés pregunta por las lentejas ("usted ya se la gastó toda en esa torre"), Gloria hace el agüero de la maleta y desde la puerta anuncia "¡me voy pa' Tunja con su papá!". Vale y Andrés celebran "¡Solos!". Ancla: Verdad o se atreve (la baraja de la Parte 1). Suspenso: juegan en el piso con la vela y Vale confiesa su deseo de las uvas: "Que tengamos un bebé"; Andrés se atraganta. Parte 7 arranca con la reacción de Andrés. Gloria ya no está en el apartamento.
+
 **Proyecto de Flow (desde el 28 oct 2026)**: el proyecto "Serie Recién mudados" ya no aparece en la cuenta. La serie sigue en el proyecto "oct 28 - 11:40" (flow.google.com/project/4d92fc93-67fc-4d66-a049-9acf7f1ca55c), con la imagen de referencia "apartment 2" (versión con cajas apiladas). Vale y Andrés se describen con el texto fijo de arriba en cada prompt.
 
 ## Tomas generadas (para reutilizar)
