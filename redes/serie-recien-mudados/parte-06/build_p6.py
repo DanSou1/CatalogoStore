@@ -54,6 +54,16 @@ LAUGHS = [  # (toma, segundo de la toma, archivo, volumen)
 VO = []
 SUBS_VO = []
 
+# Versión Facebook (FB=1): sin la placa del producto (ANC) y con cierre neutro.
+FB = os.environ.get("FB") == "1"
+if FB:
+    keep = [0, 1, 2, 3, 4, 5, 7, 8]
+    remap = {old: new for new, old in enumerate(keep)}
+    SHOTS = [SHOTS[i] for i in keep]
+    SHOTS[-1] = (os.path.join(C, "end_fb_p6.png"),) + SHOTS[-1][1:]
+    SUBS = [(remap[k],) + tuple(r) for k, *r in SUBS if k in remap]
+    LAUGHS = [(remap[k],) + tuple(r) for k, *r in LAUGHS if k in remap]
+
 def ts(t): return f"{int(t//3600)}:{int(t%3600//60):02d}:{t%60:05.2f}"
 POP = r"{\fad(60,80)\fscx86\fscy86\t(0,140,\fscx100\fscy100)}"
 
@@ -105,7 +115,7 @@ def build():
             A0, B0 = max(starts[k], at(k, a)), min(end, at(k, b))
             if B0 > A0 + 0.2:
                 L.append(f"Dialogue: 0,{ts(A0)},{ts(B0)},{st},,0,0,0,,{POP}{txt}")
-    ass = os.path.join(W, "p6.ass"); open(ass, "w").write("\n".join(L) + "\n")
+    ass = os.path.join(W, "p6" + ("-fb" if FB else "") + ".ass"); open(ass, "w").write("\n".join(L) + "\n")
     # --- video + diálogo con fundidos cortos
     ins, fc = [], []
     for p in parts: ins += ["-i", p]
@@ -137,7 +147,7 @@ def build():
                   f"adelay={d}|{d}[x{j}]")
         mix.append(f"[x{j}]")
     fc.append("".join(mix) + f"amix=inputs={len(mix)}:duration=first:normalize=0,alimiter=limit=0.93[aout]")
-    final = os.path.join(W, "recien-mudados-parte-06.mp4")
+    final = os.path.join(W, "recien-mudados-parte-06" + ("-fb" if FB else "") + ".mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]",
                     "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", final], check=True)

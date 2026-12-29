@@ -15,20 +15,26 @@ Referencias: set-sala, gloria, vale, andres (mismos media IDs de la Parte 5).
 | s6-bebe | Juegan en el piso con la vela | Andrés: "Verdad: ¿qué deseo pidió con las uvas?" Vale: "Que tengamos un bebé." Andrés se atraganta con la uva. |
 | END | Comenta UVAS y sigue la parte 7 | — |
 
-## Texto para Instagram
+## Texto para Instagram (revisado 29 dic: sin "+18")
 Recién mudados · Parte 6: Las doce uvas 🍇🎆
 Doña Gloria se quedó hasta Año Nuevo… y con los agüeros nos sacó la mejor sorpresa del año 🧳😂
 Por fin solos, volvió el juego de la Parte 1. Pero el deseo de Vale con las uvas… nadie lo vio venir 👶😳
-👇 Comenta UVAS y te avisamos cuando salga la parte 7
-📲 Verdad o se atreve por WhatsApp 300 467 5206 · Envío discreto · Contra entrega en Bogotá
-🎬 Escenas y voces creadas con IA · +18
-#RecienMudados #SerieDePareja #AñoNuevo #DoceUvas #Agüeros #HumorDePareja #Bogotá #XperienceLove
 
-## Texto para Facebook
+👇 Comenta UVAS y te avisamos cuando salga la parte 7
+📲 Verdad o se atreve por WhatsApp 300 467 5206 · contra entrega en Bogotá · link en la bio
+
+🎬 Historia y personajes inventados. Escenas y voces creadas con IA.
+
+#RecienMudados #SerieDePareja #AñoNuevo #DoceUvas #HumorDePareja #Bogotá
+
+## Texto para Facebook (revisado 29 dic: neutro, sin producto, sin cebo, 2 hashtags)
+Video: `parte-06/recien-mudados-parte-06-fb.mp4` (41,5 s: sin la placa del juego, cierre "¿Y en su casa? ¿Qué agüero no puede faltar?").
+
 Recién mudados · Parte 6: Las doce uvas 🍇🎆
 Doña Gloria nos puso a hacer todos los agüeros de Año Nuevo… y el de la maleta salió mejor de lo esperado 🧳😂
 Y cuando por fin quedaron solos, Vale soltó el deseo que pidió con las uvas 👶
-👇 ¿Qué agüero hacen ustedes? Comenta UVAS y sigue la parte 7
-📲 WhatsApp 300 467 5206 · Envío discreto · Contra entrega en Bogotá
-🎬 Escenas y voces creadas con IA
-#RecienMudados #AñoNuevo #DoceUvas #HumorDePareja #Bogotá
+
+¿Y en su casa qué agüero no puede faltar? 👇
+
+Historia y personajes inventados. Escenas creadas con IA.
+#humordepareja #parejas
