@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mi-cache-v22';
+const CACHE_NAME = 'mi-cache-v23';
 
 // Archivos esenciales para cachear
 const urlsToCache = [

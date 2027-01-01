@@ -553,7 +553,7 @@
             "nombre": "Lubricantes",
             "id": "Lubricantes"
         },
-        "precio": 38900,
+        "precio": 40900,
         "descripcion": "Lubricante íntimo sabor lychee con sensación caliente y electrizante, línea Edición Especial Sen Íntimo. Base agua de textura suave, con un dulce aroma exótico y calidez progresiva al contacto con la piel. Pensado para sumar variedad y un toque intenso a la intimidad de pareja.",
         "medidas": "30 ml",
         "recomendacionesSalud": "Base agua: compatible con condón de látex y juguetes de silicona. Por su efecto calor/electrizante, hacer una prueba en zona pequeña de piel antes del primer uso; no usar sobre mucosas con heridas o irritación."
@@ -605,9 +605,152 @@
             "nombre": "Lubricantes",
             "id": "Lubricantes"
         },
-        "precio": 28900,
+        "precio": 27900,
         "descripcion": "Lubricante íntimo Sen Íntimo sabor caramelo con sensación de calor progresivo al aplicarlo. Presentación en caja con frasco de 30 ml, ideal para juegos previos y sexo oral gracias a su sabor dulce.",
         "medidas": "Frasco de 30 ml (1.0 fl oz), en caja.",
         "recomendacionesSalud": "Aplicar sobre la zona deseada o sobre el preservativo. No usar sobre piel con heridas o irritación. No es anticonceptivo ni contiene espermicidas. Verificá compatibilidad antes de usar con juguetes de silicona, dado el efecto calor. Evitá el contacto con ojos y oídos; lavar la zona después del uso. Producto solo para adultos."
+    },
+    {
+        "id": "lubricante-26",
+        "titulo": "Lubricante chocolate sensación caliente",
+        "imagen": "./img/lubricantes/chocolate.webp",
+        "categoria": {
+            "nombre": "Lubricantes",
+            "id": "Lubricantes"
+        },
+        "precio": 27900,
+        "descripcion": "Lubricante íntimo Sen Íntimo sabor chocolate con sensación caliente. Un calor emocionante y un sabor delicioso para hacer más divertidos los juegos previos en pareja.",
+        "medidas": "30 ml",
+        "recomendacionesSalud": "Base agua: compatible con condón de látex y juguetes de silicona. Por su efecto calor, hacer una prueba en zona pequeña de piel antes del primer uso; si nota alguna reacción, suspender su uso y consultar al médico. Registro sanitario 2021DM-0024054."
+    },
+    {
+        "id": "lubricante-27",
+        "titulo": "Vibrador líquido electrizante",
+        "imagen": "./img/lubricantes/vibrador-liquido-electrizante.webp",
+        "categoria": {
+            "nombre": "Lubricantes",
+            "id": "Lubricantes"
+        },
+        "precio": 40900,
+        "descripcion": "Vibrador líquido Sen Íntimo en gotero de 5 ml: efecto vibrador sin pilas que cosquillea, hormiguea y calienta. Se activa en unos 2 minutos y su efecto dura hasta 45. Para clítoris, pezones o la parte interna de los muslos.",
+        "medidas": "5 ml",
+        "recomendacionesSalud": "Usar pocas gotas y hacer una prueba en zona pequeña de piel antes del primer uso. No aplicar sobre piel con heridas o irritación; si nota alguna reacción, suspender su uso. Registro sanitario N°2020004887."
+    },
+    {
+        "id": "lubricante-28",
+        "titulo": "Lubricante anal desensibilizante Sen Íntimo",
+        "imagen": "./img/lubricantes/anal-desensibilizante-sen.webp",
+        "categoria": {
+            "nombre": "Lubricantes",
+            "id": "Lubricantes"
+        },
+        "precio": 38900,
+        "descripcion": "Lubricante anal Sen Íntimo desensibilizante con anestésico: relaja la zona y da una lubricación sedosa y duradera para un sexo anal más cómodo. A base de agua.",
+        "medidas": "30 ml",
+        "recomendacionesSalud": "Usar con moderación: el efecto desensibilizante puede ocultar un dolor que indica lesión. Ir despacio, usar suficiente lubricación y detenerse ante cualquier molestia. Base agua: compatible con condón de látex y juguetes de silicona. Registro sanitario 2021DM-0024738."
+    },
+    {
+        "id": "lubricante-29",
+        "titulo": "Lubricante crema de whisky electrizante edición especial",
+        "imagen": "./img/lubricantes/crema-de-whisky-electrizante.webp",
+        "categoria": {
+            "nombre": "Lubricantes",
+            "id": "Lubricantes"
+        },
+        "precio": 40900,
+        "descripcion": "Lubricante íntimo Sen Íntimo Crema de Whisky, edición especial con sensación caliente electrizante: el sabor del licor cremoso con un cosquilleo que sube la temperatura del momento.",
+        "medidas": "30 ml",
+        "recomendacionesSalud": "Base agua: compatible con condón de látex y juguetes de silicona. Por su efecto calor/electrizante, hacer una prueba en zona pequeña de piel antes del primer uso; no usar sobre mucosas con heridas o irritación. Registro sanitario 2021DM-0024054."
+    },
+    {
+        "id": "lubricante-30",
+        "titulo": "Lubricante multiorgasmos Euforia con CBD",
+        "imagen": "./img/lubricantes/multiorgasmos-euforia.webp",
+        "categoria": {
+            "nombre": "Lubricantes",
+            "id": "Lubricantes"
+        },
+        "precio": 39900,
+        "descripcion": "Multiorgasmos Euforia de Sen Íntimo con extracto de Cannabis Sativa (CBD): relaja, lubrica y enciende, con un efecto eléctrico y una sensación envolvente pensados para intensificar cada caricia.",
+        "medidas": "30 ml",
+        "recomendacionesSalud": "Hacer una prueba en zona pequeña de piel antes del primer uso; no usar sobre mucosas con heridas o irritación y suspender si hay alguna reacción. Registro INVIMA N°2021028278."
+    },
+    {
+        "id": "lubricante-31",
+        "titulo": "Lubricante anal desensibilizante corazón",
+        "imagen": "./img/lubricantes/anal-corazon-10ml.webp",
+        "categoria": {
+            "nombre": "Lubricantes",
+            "id": "Lubricantes"
+        },
+        "precio": 26900,
+        "descripcion": "Lubricante anal desensibilizante Sen Íntimo en práctica presentación de corazón de 10 ml: lubricación prolongada para disfrutar la penetración anal con más comodidad. Ideal para llevar.",
+        "medidas": "10 ml",
+        "recomendacionesSalud": "Usar con moderación: el efecto desensibilizante puede ocultar un dolor que indica lesión. Ir despacio y detenerse ante cualquier molestia. Registro sanitario 2021DM-0024738."
+    },
+    {
+        "id": "cosmeticos-11",
+        "titulo": "Splash corporal Attract",
+        "imagen": "./img/cosmeticos/splash-attract.webp",
+        "categoria": {
+            "nombre": "cosmeticos",
+            "id": "cosmeticos"
+        },
+        "precio": 34900,
+        "descripcion": "Splash corporal Sen Íntimo Attract con una fragancia dulce y fresca que acompaña tu día: aroma envolvente y duradero, ideal para salidas especiales o para sentirte segura en cualquier momento.",
+        "medidas": "125 ml",
+        "recomendacionesSalud": "Uso externo. Aplicar sobre la piel sana, evitar ojos y mucosas. Notificación sanitaria NSOC32074-24CO."
+    },
+    {
+        "id": "cosmeticos-12",
+        "titulo": "Splash corporal Forever",
+        "imagen": "./img/cosmeticos/splash-forever.webp",
+        "categoria": {
+            "nombre": "cosmeticos",
+            "id": "cosmeticos"
+        },
+        "precio": 34900,
+        "descripcion": "Splash Forever de Sen Íntimo: fragancia intensa, dulce y cálida. Abre con notas frutales de granada, durazno y manzana y evoluciona a un corazón floral de peonía roja, con un carácter sofisticado que deja huella.",
+        "medidas": "125 ml",
+        "recomendacionesSalud": "Uso externo. Aplicar sobre la piel sana, evitar ojos y mucosas. Notificación sanitaria NSOC32074-24CO."
+    },
+    {
+        "id": "cosmeticos-13",
+        "titulo": "Splash corporal Seduction",
+        "imagen": "./img/cosmeticos/splash-seduction.webp",
+        "categoria": {
+            "nombre": "cosmeticos",
+            "id": "cosmeticos"
+        },
+        "precio": 34900,
+        "descripcion": "Splash Seduction de Sen Íntimo: fragancia liviana y floral, alegre y coqueta. Abre con una nota dulce de ciruela roja y se suaviza con fresia; perfecta para el día a día.",
+        "medidas": "125 ml",
+        "recomendacionesSalud": "Uso externo. Aplicar sobre la piel sana, evitar ojos y mucosas. Notificación sanitaria NSOC32074-24CO."
+    },
+    {
+        "id": "cosmeticos-14",
+        "titulo": "Brillo labial con feromonas frutos rojos 20 ml",
+        "imagen": "./img/cosmeticos/brillo-labial-20ml.webp",
+        "categoria": {
+            "nombre": "cosmeticos",
+            "id": "cosmeticos"
+        },
+        "precio": 34900,
+        "descripcion": "Brillo labial Sen Íntimo con feromonas, sabor y aroma a frutos rojos: labios jugosos, un sabor delicioso y un toque extra de seducción para cualquier ocasión.",
+        "medidas": "20 ml",
+        "recomendacionesSalud": "Uso externo en labios. Suspender si hay irritación. Notificación sanitaria NSOC04602-21CO."
+    },
+    {
+        "id": "cosmeticos-15",
+        "titulo": "Brillo labial con feromonas frutos rojos 10 ml",
+        "imagen": "./img/cosmeticos/brillo-labial-10ml.webp",
+        "categoria": {
+            "nombre": "cosmeticos",
+            "id": "cosmeticos"
+        },
+        "precio": 19900,
+        "descripcion": "Brillo labial Sen Íntimo con feromonas sabor frutos rojos, en presentación de 10 ml: realza tus labios con brillo, un sabor delicioso y un aroma cautivador.",
+        "medidas": "10 ml",
+        "recomendacionesSalud": "Uso externo en labios. Suspender si hay irritación. Notificación sanitaria NSOC04602-21CO."
     }
 ]
